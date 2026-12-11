@@ -41,10 +41,7 @@ override the current chart.
 
 | Human | Role | Responsibility |
 |---|---|---|
-| **Hans Westphal** | CEO | Founder, final authority, and approver for consequential decisions. |
-| **Alan** | Physical Wealth / fitness lane | Supports fitness, nutrition, and Physical Wealth work. |
-| **Brian** | Financial and insurance lane | Supports financial and insurance research work. |
-| **Wolfgang Westphal** | Time and Social Wealth support | Supports Time Wealth, Social Wealth, Instagram, and content work. |
+| **Hans Westphal** | Founder and CEO | The only human in HVE: final authority and approver for consequential decisions. |
 
 **Retired agents:** Vulcan and Scotty (retired 2026-12-06), and Luna, Mika,
 HVE-COS, HVE-Librarian, HVE-Coder-Jr, HVE-Coder-Sr, Mercury, and Apollo are
