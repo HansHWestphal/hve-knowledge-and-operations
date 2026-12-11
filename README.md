@@ -13,24 +13,29 @@ runtime, the Life OS application repository, or a general software codebase.
 
 ## Current organization
 
-The current role authority is recorded in
-[the September 18, 2026 org chart](agent-communications/2026-09-18-hve-org-chart-v5.0.md).
-Historical org charts remain available for provenance but do not override the
-current chart.
+The current role authority is
+[HVE Organization and Fleet v6.1](agent-communications/2026-12-06-hve-org-chart-v6.1.md)
+(December 6, 2026, approved by Hans), mirrored from the G16-hermes-hve-fleet repo.
+Historical org charts in this repo remain available for provenance but do not
+override the current chart.
 
-### Agents
+### Local agent fleet (Hermes on the G16)
 
 | Agent | Role | Responsibility |
 |---|---|---|
-| **Luna** | CTO / Head Architect | Owns technical architecture, systems design, implementation direction, and technical decisions within HVE authority. |
-| **Mika** | Executive strategy agent, powered by Grok | Leads workforce, revenue, growth, and strategic partnership support. |
-| **HVE-COS** (`hve-chief-of-staff`) | Operational Chief of Staff | Coordinates continuity, reviews, routing, operational execution, and decision preparation. |
-| **HVE-Librarian** | Knowledge steward | Owns knowledge retrieval, provenance, information architecture, and knowledge-layer curation. |
-| **HVE-Coder-Jr** | Bounded coding specialist | Implements approved bounded coding work and all governed skill enhancements and net-new skills. |
-| **HVE-Coder-Sr** | Senior coding specialist | Handles heavyweight, broad, architectural, or high-risk coding work. |
-| **HVE-CFO** | Chief Financial Officer | Owns treasury, bookkeeping, reconciliation, tax, and financial operations. |
-| **Vulcan** | Forge Engineer, Mercury build owner, and HVE-Website Lead | Owns Hailo and edge implementation work, the Mercury build on the Raspberry Pi, and HVE website leadership. |
-| **Mercury** | Chief Bitcoin Infrastructure & Payment Officer | Owns Bitcoin infrastructure, Lightning, payment operations, and related edge systems. |
+| **SCIPIO** (Scipio Africanus, profile `hve-fleet`) | Fleet Lead and Chief of Staff | Hans's single front door: priorities, continuity, decision preparation, routing to subagents, verification, morning brief, decision ledger. |
+| **CFO** (profile `hve-cfo`) | Chief Financial Officer | Treasury, bookkeeping, reconciliation, tax, and financial operations. Separate locked profile; financial data stays local. |
+| **Subagents** | Directed by SCIPIO | Bounded architecture, research, knowledge, and coding work. |
+
+### Wider HVE fleet
+
+| Agent | Platform | Responsibility |
+|---|---|---|
+| **Atlas** | M365 Copilot | Systems-level partner: continuity, architecture, synthesis, and governance. |
+| **Faber** | Grok Build TUI | Operates and maintains the G16 laptop. |
+| *(open)* | To be filled | HVE website lead (vacant since Vulcan retired 2026-12-06). |
+| **ScottyJR** | GitHub Copilot | Operates HVE's Microsoft 365 and Azure tenant. |
+| **Grok Bots** (including G16) | Grok Bot | Specialist research, planning, build, and monitoring agents. |
 
 ### Humans
 
@@ -41,8 +46,10 @@ current chart.
 | **Brian** | Financial and insurance lane | Supports financial and insurance research work. |
 | **Wolfgang Westphal** | Time and Social Wealth support | Supports Time Wealth, Social Wealth, Instagram, and content work. |
 
-**Retired agents:** Atlas and Apollo are retired and are not current fleet
-members. Historical references remain unchanged where they preserve provenance.
+**Retired agents:** Vulcan and Scotty (retired 2026-12-06), and Luna, Mika,
+HVE-COS, HVE-Librarian, HVE-Coder-Jr, HVE-Coder-Sr, Mercury, and Apollo are
+not current fleet members. Historical references remain unchanged where they
+preserve provenance.
 
 ## Repository structure
 

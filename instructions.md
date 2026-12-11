@@ -9,10 +9,10 @@ Current definitions, priorities, ownership, and policy live in the approved
 operating plan and weekly decision ledger. This file is not a decision log.
 
 The current role reference is
-[`agent-communications/2026-09-18-hve-org-chart-v5.0.md`](agent-communications/2026-09-18-hve-org-chart-v5.0.md).
-The August 2026 authority record remains the historical authority baseline;
-the September chart supersedes it for current role assignments where they
-conflict.
+[HVE Organization and Fleet v6.1](agent-communications/2026-12-06-hve-org-chart-v6.1.md)
+(December 6, 2026). The August 2026 authority record remains the historical
+authority baseline; v6.1 supersedes it and all earlier charts for current role
+assignments where they conflict.
 
 ## Source map
 
